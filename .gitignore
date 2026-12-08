@@ -1,0 +1,22 @@
+# Local Python environments
+.venv/
+.venv*/
+venv/
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local assignment datasets and reference annotations
+IEMOCAP/
+reference/
+
+# Generated audio, manifests, features, and model artifacts
+outputs/
+
+# Local secrets and macOS metadata
+.env
+.env.*
+!.env.example
+.DS_Store
